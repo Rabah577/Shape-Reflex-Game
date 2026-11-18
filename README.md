@@ -1,4 +1,3 @@
-# Shape-Reflex-Game
 # Shape Reflex Game
 
 ![Gameplay Demo](demo.gif)
@@ -18,17 +17,6 @@ A fast-paced arcade reflex game built from scratch in **Python** using **Pygame*
 * **Event-Driven Loop:** Handles custom asynchronous spawn timers (`pygame.USEREVENT`), mouse/keyboard input detection, and sprite group management.
 * **Ergonomic UX:** Supports dual input methods (click or hover + Spacebar) for smooth gameplay across different devices.
 
-## Installation & Run
-1. Clone this repository:
-   ```bash
-   git clone https://github.com
-   cd Shape-Reflex-Game
-   ```
-2. Install the required dependency:
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Run the game:
-   ```bash
-   python game.py
-   ```
+## How to Run
+1. Install Pygame: `pip install -r requirements.txt`
+2. Launch the game: `python game.py`
